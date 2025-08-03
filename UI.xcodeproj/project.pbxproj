@@ -48,6 +48,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		CE42E15C2E3FF3010031773F /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		CE76BF5D2CC6E8F90053FF78 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		CE7F585B2CB2F71E00844AE8 /* UI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE7F585E2CB2F71E00844AE8 /* UIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIApp.swift; sourceTree = "<group>"; };
@@ -87,6 +88,7 @@
 		CE7F58522CB2F71E00844AE8 = {
 			isa = PBXGroup;
 			children = (
+				CE42E15C2E3FF3010031773F /* .gitignore */,
 				CEDFF7552CBC88D300A42F28 /* Configuration */,
 				CEDFF7522CBC886700A42F28 /* SE */,
 				CE7F58832CB2F8A300844AE8 /* Utils */,
